@@ -5,7 +5,7 @@ altitude. Shows its profile, the model in 3D and the flow through it, with perfo
 mass. Saves STL, STEP and CSV.
 
 The Qt Widgets twin of the Qt Quick sample [Nozzle Designer](../NozzleDesigner): the same app and the same design, made
-with widgets, layouts and `QPainter`. [How they compare](https://github.com/deveshrai/qt-android-fullport/blob/main/docs/WIDGETS-TWINS.md).
+with widgets, layouts and `QPainter`. [How they compare](https://github.com/deveshrai/quarry-samples/blob/main/docs/WIDGETS-TWINS.md).
 
     NozzleDesignerWidgets --view 1 --cluster 3 --altitude 20
 

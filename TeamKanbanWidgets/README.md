@@ -6,7 +6,7 @@ them, give them labels, a person, a due date and a checklist; *My work* lists yo
 boards; export a board as Markdown.
 
 The Qt Widgets twin of the Qt Quick sample [TeamKanban](../TeamKanban): the same app and the same design, made
-with widgets, layouts and `QPainter`. [How they compare](https://github.com/deveshrai/qt-android-fullport/blob/main/docs/WIDGETS-TWINS.md).
+with widgets, layouts and `QPainter`. [How they compare](https://github.com/deveshrai/quarry-samples/blob/main/docs/WIDGETS-TWINS.md).
 
     TeamKanbanWidgets --board "Website relaunch"
 

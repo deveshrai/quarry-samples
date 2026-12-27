@@ -4,7 +4,7 @@ A watchlist with live prices, and for the picked one a chart over 1 month to 5 y
 figures, the company and the daily history. From Yahoo Finance and SEC EDGAR; no key needed.
 
 The Qt Widgets twin of the Qt Quick sample [Stock Dashboard](../StockDashboard): the same app and the same design, made
-with widgets, layouts and `QPainter`. [How they compare](https://github.com/deveshrai/qt-android-fullport/blob/main/docs/WIDGETS-TWINS.md).
+with widgets, layouts and `QPainter`. [How they compare](https://github.com/deveshrai/quarry-samples/blob/main/docs/WIDGETS-TWINS.md).
 
 ## Any screen size
 

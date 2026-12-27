@@ -5,7 +5,7 @@ or makes a sample scan; cleans stray points; builds a watertight surface or a te
 OBJ and PLY.
 
 The Qt Widgets twin of the Qt Quick sample [Point Cloud Studio](../PointCloud): the same app and the same design, made
-with widgets, layouts and `QPainter`. [How they compare](https://github.com/deveshrai/qt-android-fullport/blob/main/docs/WIDGETS-TWINS.md).
+with widgets, layouts and `QPainter`. [How they compare](https://github.com/deveshrai/quarry-samples/blob/main/docs/WIDGETS-TWINS.md).
 
     PointCloudWidgets --sample 0 --mesh
 

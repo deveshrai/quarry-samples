@@ -244,13 +244,13 @@ Making these apps showed faults in Quarry's Qt. They are fixed there, so **your 
 too** when you build them again:
 
 - **3D in a Widgets app stayed black** the first time it was shown, until something else in the window
-  changed ([patch 0033](https://github.com/deveshrai/qt-android-fullport/blob/main/patches/qtbase/0033-widgets-compose-gpu-widgets-as-just-painted.patch)).
+  changed ([patch 0033](https://github.com/deveshrai/quarry/blob/main/patches/qtbase/0033-widgets-compose-gpu-widgets-as-just-painted.patch)).
 - **Apps built from a `.pro` had no HTTPS.** OpenSSL was only added to CMake builds
-  ([patch 0034](https://github.com/deveshrai/qt-android-fullport/blob/main/patches/qtbase/0034-android-qmake-apps-with-openssl.patch)).
+  ([patch 0034](https://github.com/deveshrai/quarry/blob/main/patches/qtbase/0034-android-qmake-apps-with-openssl.patch)).
 - **An empty strip stayed at the top** after the screen keyboard closed, when the text field was near
-  the bottom ([patch 0035](https://github.com/deveshrai/qt-android-fullport/blob/main/patches/qtbase/0035-android-no-margin-left-after-the-keyboard.patch)).
+  the bottom ([patch 0035](https://github.com/deveshrai/quarry/blob/main/patches/qtbase/0035-android-no-margin-left-after-the-keyboard.patch)).
 - **Back left the app with a dialog still open**
-  ([patch 0032](https://github.com/deveshrai/qt-android-fullport/blob/main/patches/qtbase/0032-android-back-closes-widget-dialogs-and-menus.patch)).
+  ([patch 0032](https://github.com/deveshrai/quarry/blob/main/patches/qtbase/0032-android-back-closes-widget-dialogs-and-menus.patch)).
 
 And traps in Qt Widgets that `kit.cpp` gets around:
 

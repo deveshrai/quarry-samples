@@ -5,7 +5,7 @@ history, gauges, switches, sliders and text; alerts when a reading passes a limi
 of every topic; and a demo home, so that everything works without a broker.
 
 The Qt Widgets twin of the Qt Quick sample [IotDashboard](../IotDashboard): the same app and the same design, made
-with widgets, layouts and `QPainter`. [How they compare](https://github.com/deveshrai/qt-android-fullport/blob/main/docs/WIDGETS-TWINS.md).
+with widgets, layouts and `QPainter`. [How they compare](https://github.com/deveshrai/quarry-samples/blob/main/docs/WIDGETS-TWINS.md).
 
     IotDashboardWidgets --page explorer
     IotDashboardWidgets --broker test.mosquitto.org --topics "home/#"

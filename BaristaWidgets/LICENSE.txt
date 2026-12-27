@@ -1,5 +1,5 @@
 BaristaWidgets, one of Quarry's samples
-https://github.com/deveshrai/qt-android-fullport
+https://github.com/deveshrai/quarry-samples
 
 SPDX-License-Identifier: MIT OR Apache-2.0
 

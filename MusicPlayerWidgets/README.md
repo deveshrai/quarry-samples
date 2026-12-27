@@ -5,7 +5,7 @@ sleep timer, and episodes to download. It opens where you left it. Comes with sa
 sample podcast that the app makes itself.
 
 The Qt Widgets twin of the Qt Quick sample [Music Player](../MusicPlayer): the same app and the same design, made
-with widgets, layouts and `QPainter`. [How they compare](https://github.com/deveshrai/qt-android-fullport/blob/main/docs/WIDGETS-TWINS.md).
+with widgets, layouts and `QPainter`. [How they compare](https://github.com/deveshrai/quarry-samples/blob/main/docs/WIDGETS-TWINS.md).
 
     MusicPlayerWidgets --album 0 --play --now
 

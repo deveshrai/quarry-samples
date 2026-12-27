@@ -1,7 +1,7 @@
 # Quarry samples
 
 Small, complete apps made with Qt 6, for you to open, change and build your own from. They come with
-[Quarry](https://github.com/deveshrai/qt-android-fullport), the Qt IDE that runs on Android, and
+[Quarry](https://github.com/deveshrai/quarry), the Qt IDE that runs on Android, and
 they build in desktop Qt too.
 
 There are 21 apps. 14 of them exist twice, once in Qt Quick (QML) and once in Qt Widgets, with the

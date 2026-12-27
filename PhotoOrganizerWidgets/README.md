@@ -5,7 +5,7 @@ photo's details, finding copies, importing. The photos themselves are never chan
 sample photos.
 
 The Qt Widgets twin of the Qt Quick sample [Photo Organizer](../PhotoOrganizer): the same app and the same design, made
-with widgets, layouts and `QPainter`. [How they compare](https://github.com/deveshrai/qt-android-fullport/blob/main/docs/WIDGETS-TWINS.md).
+with widgets, layouts and `QPainter`. [How they compare](https://github.com/deveshrai/quarry-samples/blob/main/docs/WIDGETS-TWINS.md).
 
     PhotoOrganizerWidgets --view 3 --details 1
 

@@ -5,7 +5,7 @@ of stencils to cut and spray. The subject is found on the device by a small neur
 (downloaded once, 4.6 MB), run with ggml, llama.cpp's tensor library.
 
 The Qt Widgets twin of the Qt Quick sample [Pop Stencil](../PopStencil): the same app and the same design, made
-with widgets, layouts and `QPainter`. [How they compare](https://github.com/deveshrai/qt-android-fullport/blob/main/docs/WIDGETS-TWINS.md).
+with widgets, layouts and `QPainter`. [How they compare](https://github.com/deveshrai/quarry-samples/blob/main/docs/WIDGETS-TWINS.md).
 
     PopStencilWidgets --sample --view stencils
 
