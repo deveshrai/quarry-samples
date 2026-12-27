@@ -1,0 +1,42 @@
+# Which license covers what, in the form of https://reuse.software. `reuse lint` checks it.
+version = 1
+SPDX-PackageName = "Quarry samples"
+SPDX-PackageDownloadLocation = "https://github.com/deveshrai/quarry-samples"
+
+# For people to build their own apps from.
+[[annotations]]
+path = "**"
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 Quarry contributors"
+SPDX-License-Identifier = "MIT OR Apache-2.0"
+
+[[annotations]]
+path = ["Assistant*/3rdparty/**", "PopStencil*/3rdparty/**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2023-2026 The ggml authors"
+SPDX-License-Identifier = "MIT"
+
+# Lucide's icons. Each says so in its first line; the app icons beside them are Quarry's own.
+[[annotations]]
+path = ["*/icons/*.svg", "*/icons/LICENSE-Lucide.txt"]
+precedence = "override"
+SPDX-FileCopyrightText = ["2022 Lucide Contributors", "2013-2022 Cole Bemis (Feather)"]
+SPDX-License-Identifier = "ISC AND MIT"
+
+[[annotations]]
+path = "*/icons/app-icon.svg"
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Quarry contributors"
+SPDX-License-Identifier = "MIT OR Apache-2.0"
+
+[[annotations]]
+path = ["PopStencil*/sample/flower.jpg", "PopStencil*/sample/LICENSE-flower.txt"]
+precedence = "override"
+SPDX-FileCopyrightText = "The Qt Company Ltd."
+SPDX-License-Identifier = "BSD-3-Clause"
+
+[[annotations]]
+path = "JsPad/fonts/**"
+precedence = "override"
+SPDX-FileCopyrightText = "2020 The JetBrains Mono Project Authors"
+SPDX-License-Identifier = "OFL-1.1"
